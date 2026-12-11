@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Random Number Generator</title>
+   <style>
+     .number-box {
+	   width: 50px;
+	   text-align: center;
+	   margin: 5px;
+	   font-size: 18px;
+	}
+	</style>
+</head>
+<body>
+   <h2>Random Number Generator (1-59)</h2>
+   
+   <!-- Button -->
+   <button onclick="generateNumbers()">Genrate Numbers</button>
+   <br><br>
+   
+   <!-- Six Textboxes -->
+   <input type="test" id="num1" class="number-box" readonly>
+   <input type="text" id="num2" class="number=box" readonly>
+   <input type="text" id="num3" class="number-box" readonly>
+   <input type="text" id="num4" class="number-box" readonly>
+   <input type="text" id="num5" class="number-box" readonly>
+   <input type="text" id="num6" class="number-box" readonly>
+   
+   <script>
+    function getRandomNumber()  {
+	    return Math.floor(Math.random() * 59) + 1;
+	}
+	
+	function generateNumbers() {
+	  Let Numbers = [] ;
+	  
+	  // Ensure unique Numbers
+	  while (number.length < 6) {
+	    let num = getRandomNumber ();
+		if (!numbers.includes(num)) {
+		  numbers.push(num);
+		}
+	  }
+	  
+	  // Sort numbers (optional, like lottery balls)
+	  numbers.sort((a, b) => a - b);
+	  
+	  // Display in textboxes
+	  for (let 1 = 0; i < 6; i++) {
+	    document.getElementById("num" + (i + 1)).value = numbers[i];
+	  }
+	}
+	</script>
+</body>
+</html>
+
+		
+		
+	
+	
+   
